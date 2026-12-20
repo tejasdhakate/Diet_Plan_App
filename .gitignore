@@ -12,4 +12,23 @@
 /captures
 .externalNativeBuild
 .cxx
+
+# Local configuration, API keys & secrets
 local.properties
+.env
+.env.*
+!.env.example
+secrets/
+secrets.xml
+**/res/values/secrets.xml
+
+# Firebase config
+app/google-services.json
+
+# Android signing keys & built artifacts
+*.jks
+*.keystore
+*.p12
+keystore.properties
+*.apk
+*.aab
