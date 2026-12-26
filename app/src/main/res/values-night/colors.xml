@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Core Brand Palette (Dark Mode) -->
+    <color name="primary">#52B788</color>
+    <color name="primary_dark">#40916C</color>
+    <color name="primary_light">#74C69D</color>
+    <color name="primary_container">#1E3A2C</color>
+    <color name="on_primary">#0A1F15</color>
+    <color name="on_primary_container">#D8F3DC</color>
+
+    <!-- Accents -->
+    <color name="accent_loss">#F08A54</color>
+    <color name="accent_loss_container">#3E2418</color>
+    <color name="on_accent_loss">#231108</color>
+
+    <color name="accent_gain">#48CAE4</color>
+    <color name="accent_gain_container">#123038</color>
+    <color name="on_accent_gain">#061C22</color>
+
+    <!-- Meal Badge Colors -->
+    <color name="meal_breakfast">#FBBF24</color>
+    <color name="meal_breakfast_bg">#3B2F13</color>
+    <color name="meal_lunch">#52B788</color>
+    <color name="meal_lunch_bg">#1B3629</color>
+    <color name="meal_snack">#A78BFA</color>
+    <color name="meal_snack_bg">#2B2142</color>
+    <color name="meal_dinner">#48CAE4</color>
+    <color name="meal_dinner_bg">#123038</color>
+
+    <!-- Hydration -->
+    <color name="water_active">#38BDF8</color>
+    <color name="water_inactive">#2A3A33</color>
+    <color name="water_container">#143040</color>
+
+    <!-- Surfaces & Neutrals -->
+    <color name="bg_screen">#0F1612</color>
+    <color name="surface_card">#17221C</color>
+    <color name="surface_subtle">#1F2E26</color>
+    <color name="stroke_subtle">#283A30</color>
+
+    <!-- Typography -->
+    <color name="text_primary">#ECF3EE</color>
+    <color name="text_secondary">#A4B5AA</color>
+    <color name="text_muted">#6E8276</color>
+
+    <!-- Status -->
+    <color name="status_success">#4ADE80</color>
+    <color name="status_success_bg">#143320</color>
+    <color name="status_warning">#FBBF24</color>
+    <color name="status_warning_bg">#3B2E12</color>
+    <color name="status_info">#38BDF8</color>
+    <color name="status_info_bg">#122E3D</color>
+</resources>

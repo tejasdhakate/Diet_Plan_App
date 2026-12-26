@@ -1,34 +1,32 @@
 package com.adspace.dietplanapp;
 
-import androidx.appcompat.app.AppCompatActivity;
 import android.content.Intent;
 import android.os.Bundle;
 import android.view.View;
-import android.widget.Button;
-public class MainActivity extends AppCompatActivity {
 
+import androidx.appcompat.app.AppCompatActivity;
+
+public class MainActivity extends AppCompatActivity {
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_main);
 
-        Button Button = findViewById(R.id.button);
+        View btnStart = findViewById(R.id.button);
+        View btnSkip = findViewById(R.id.btn_skip_to_plans);
 
-        Button.setOnClickListener(new View.OnClickListener() {
-            @Override
-
-
-            public void onClick (View v) {
-
-                openPage2Activity();
-            }
-
+        btnStart.setOnClickListener(v -> {
+            Intent intent = new Intent(this, Login1.class);
+            startActivity(intent);
         });
-    }
 
-    private void openPage2Activity() {
-        Intent intent = new Intent(this, Login1.class );
-        startActivity(intent);
+        if (UserPrefs.isRegistered(this)) {
+            btnSkip.setVisibility(View.VISIBLE);
+            btnSkip.setOnClickListener(v -> {
+                Intent intent = new Intent(this, MainActivity3.class);
+                startActivity(intent);
+            });
+        }
     }
 }

@@ -1,14 +1,12 @@
 package com.adspace.dietplanapp;
 
+import android.os.Bundle;
 import androidx.appcompat.app.AppCompatActivity;
 
-import android.os.Bundle;
-
 public class DAY2 extends AppCompatActivity {
-
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        setContentView(R.layout.activity_day2);
+        DayDetailHelper.bind(this, DietPlanData.PLAN_GAIN, 2);
     }
 }

@@ -1,13 +1,64 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="colorPrimary">#FFC107</color>
-    <color name="colorPrimaryDark">#FFC107</color>
-    <color name="colorAccent">#FF5722</color>
-    <color name="colortextfirst">#050505</color>
-    <color name="colortextsecond">#777474</color>
-    <color name="color_view">#A5A2A2</color>
-    <color name="white">#ffffff</color>
-    <color name="vanila">#0B6477</color>
+    <!-- Core Brand Palette (Botanical Wellness) -->
+    <color name="primary">#1B6B4A</color>
+    <color name="primary_dark">#124D35</color>
+    <color name="primary_light">#2B8A63</color>
+    <color name="primary_container">#E3F2EA</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="on_primary_container">#0E3B28</color>
 
+    <!-- Accent: Warm Coral-Amber (Weight Loss / Calories) -->
+    <color name="accent_loss">#E06A2E</color>
+    <color name="accent_loss_container">#FCECE2</color>
+    <color name="on_accent_loss">#FFFFFF</color>
 
+    <!-- Accent: Ocean Teal (Weight Gain / Strength) -->
+    <color name="accent_gain">#0B6477</color>
+    <color name="accent_gain_container">#E0F2F5</color>
+    <color name="on_accent_gain">#FFFFFF</color>
+
+    <!-- Meal Badge Colors -->
+    <color name="meal_breakfast">#D97706</color>
+    <color name="meal_breakfast_bg">#FEF3C7</color>
+    <color name="meal_lunch">#1B6B4A</color>
+    <color name="meal_lunch_bg">#E3F2EA</color>
+    <color name="meal_snack">#7C3AED</color>
+    <color name="meal_snack_bg">#EDE9FE</color>
+    <color name="meal_dinner">#0B6477</color>
+    <color name="meal_dinner_bg">#E0F2F5</color>
+
+    <!-- Hydration -->
+    <color name="water_active">#0284C7</color>
+    <color name="water_inactive">#E2E8F0</color>
+    <color name="water_container">#E0F2FE</color>
+
+    <!-- Surfaces & Neutrals -->
+    <color name="bg_screen">#F5F7F4</color>
+    <color name="surface_card">#FFFFFF</color>
+    <color name="surface_subtle">#EDF2EC</color>
+    <color name="stroke_subtle">#E0E7DF</color>
+
+    <!-- Typography -->
+    <color name="text_primary">#142019</color>
+    <color name="text_secondary">#55665D</color>
+    <color name="text_muted">#87968E</color>
+
+    <!-- Status -->
+    <color name="status_success">#15803D</color>
+    <color name="status_success_bg">#DCFCE7</color>
+    <color name="status_warning">#B45309</color>
+    <color name="status_warning_bg">#FEF3C7</color>
+    <color name="status_info">#0369A1</color>
+    <color name="status_info_bg">#E0F2FE</color>
+
+    <!-- Legacy compatibility aliases -->
+    <color name="colorPrimary">@color/primary</color>
+    <color name="colorPrimaryDark">@color/primary_dark</color>
+    <color name="colorAccent">@color/accent_loss</color>
+    <color name="colortextfirst">@color/text_primary</color>
+    <color name="colortextsecond">@color/text_secondary</color>
+    <color name="color_view">@color/stroke_subtle</color>
+    <color name="white">#FFFFFF</color>
+    <color name="vanila">@color/accent_gain</color>
 </resources>
