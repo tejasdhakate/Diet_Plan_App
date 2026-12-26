@@ -64,11 +64,11 @@
 
                 <ImageView
                     android:id="@+id/imageView3"
-                    android:layout_width="112dp"
-                    android:layout_height="112dp"
+                    android:layout_width="136dp"
+                    android:layout_height="136dp"
                     android:layout_gravity="center"
                     android:scaleType="fitCenter"
-                    app:srcCompat="@drawable/_02281109_448383867311924_6400901512632934581_n_removebg_preview"
+                    app:srcCompat="@drawable/ic_launcher_foreground"
                     android:contentDescription="@string/app_logo" />
             </FrameLayout>
 

@@ -1,4 +1,8 @@
-# Diet Plan App
+<p align="center">
+  <img src="screenshots/app_icon_preview.png" width="96" alt="Diet Plan App Icon" />
+</p>
+
+<h1 align="center">Diet Plan App</h1>
 
 A modern Material 3 Android app for structured 7-day Indian **Weight Gain** and **Weight Loss** meal plans, live BMI calculation, hydration tracking, and daily meal progress.
 
